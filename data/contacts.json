@@ -1,0 +1,26 @@
+[
+  {
+    "id": "61c5c0b0-f09c-47ce-8adb-c3c6ea9f5a1c",
+    "name": "Benedict Mohammed",
+    "phone": "08065755898",
+    "email": "benaruwa@gmail.com"
+  },
+  {
+    "id": "596b34a6-0de9-48e9-b466-1ecf070281b0",
+    "name": "Grace Abbey",
+    "phone": "09076493954",
+    "email": "grace.abbey@yahoo.com"
+  },
+  {
+    "id": "a9fdbc2c-168e-4203-ab89-db4f658d47d4",
+    "name": "Craig Cole",
+    "phone": "07054836492",
+    "email": "craig.cole@yahoo.com"
+  },
+  {
+    "id": "fd69c587-8a5a-470f-a7d5-ae9e19ec6a7f",
+    "name": "Peter Aruwa",
+    "phone": "09067008473",
+    "email": "peteraruwa@gmail.com"
+  }
+]
